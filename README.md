@@ -54,22 +54,22 @@ Ingreso: Título “Programación”, Descripción “Taller de programación”
 
 Acción: botón Guardar.
 Esperado: aparece en el listado.
-![Alta](img/caso1_alta.png)
+![Alta](img/imgcaso1_alta.png)
 GET por id
 
 Acción: botón Ver detalle en un ítem.
 Esperado: alerta con ID, Título, Descripción.
-![Detalle por ID](img/caso2_get_id.png)
+![Detalle por ID](img/imgcaso2_get_id.png)
 DELETE por id
 
 Acción: botón Eliminar en un ítem.
 Esperado: el ítem desaparece del listado.
-![Delete uno](img/caso3_delete_id.png)
+![Delete uno](img/imgcaso3_delete_id.png)
 DELETE todos
 
 Acción: botón Eliminar todo.
 Esperado: listado vacío y GET /api/concepts devuelve [].
-![Delete todos](img/caso4_delete_all.png)
+![Delete todos](img/imgcaso4_delete_all.png)
 
 Documentacion tecnica
 
