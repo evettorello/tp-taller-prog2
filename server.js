@@ -1,4 +1,5 @@
-// server.js — versión estable
+// server.js — versión estable (copia completa)
+
 const http = require('http');
 const fs   = require('fs');
 const path = require('path');
@@ -63,7 +64,7 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(204);
     return res.end();
   }
- 
+  // ------------------------
 
   const url = new URL(req.url, `http://${req.headers.host}`);
   const method = req.method;
@@ -75,7 +76,7 @@ const server = http.createServer(async (req, res) => {
   const isCollection = pathname === '/api/concepts';
   const idMatch = pathname.match(/^\/api\/concepts\/(\d+)$/);
 
-  //      API 
+  // --- API ---
   if (pathname.startsWith('/api/concepts')) {
     // GET /api/concepts
     if (method === 'GET' && isCollection) {
@@ -123,7 +124,7 @@ const server = http.createServer(async (req, res) => {
 
     return sendJSON(res, 405, { error: 'Method/route not allowed' });
   }
-  // static
+  // --- estáticos ---
   return serveStatic(req, res);
 });
 
