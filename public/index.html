@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>TP Taller Prog 2</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Conceptos</h1>
+
+  <form id="form">
+    <input type="text" id="title" placeholder="Título" required />
+    <textarea id="description" placeholder="Descripción" required></textarea>
+    <button type="submit">Guardar</button>
+  </form>
+
+  <div class="actions">
+    <button id="btn-refresh">Refrescar lista</button>
+    <button id="btn-delete-all" class="danger">Eliminar todo</button>
+  </div>
+
+  <ul id="list"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
